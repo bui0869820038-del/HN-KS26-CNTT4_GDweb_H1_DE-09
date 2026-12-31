@@ -3,7 +3,7 @@
 - **Mã đề:** 09
 - **Họ tên:** Bùi Nhật Minh
 - **Lớp:** CNTT04
-- **Link repository:** https://github.com/bui0869820038-del/HN-KS26-CNTT4_GDweb_H1_DE-09.git
+- **Link repository:** https://github.com/bui0869820038-del/HN-KS26-CNTT4_GDweb_H1_DE-09
 - **Hệ điều hành (Windows/macOS):** Windows
 - **Trình duyệt dùng để kiểm tra (Chrome/Edge…):** Chrome
 
